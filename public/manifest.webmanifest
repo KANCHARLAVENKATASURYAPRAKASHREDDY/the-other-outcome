@@ -1,0 +1,17 @@
+{
+  "name": "The Other Outcome",
+  "short_name": "Other Outcome",
+  "description": "What is reality when nobody is watching? Four interactive first-person 3D quantum mechanics experiments.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#1d1b18",
+  "theme_color": "#1d1b18",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
